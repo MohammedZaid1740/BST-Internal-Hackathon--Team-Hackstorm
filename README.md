@@ -1,4 +1,4 @@
-# BST-Internal-Hackathon--Team-Hackstorm
+# BST-Internal-Hackathon- Team-Hackstorm
 # BST Smart Exam Planner
 
 ![Exam Planner Thumbnail](./docs/thumbnail.png)
